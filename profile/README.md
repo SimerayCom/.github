@@ -1,6 +1,6 @@
 <p><strong><img src="assets/flags/gb.svg" width="20" alt=""/> English</strong> · <a href="README.tr.md"><img src="assets/flags/tr.svg" width="20" alt=""/> Türkçe</a></p>
 
-<img alt="Simeray" src="assets/5025241c17eb.svg" width="100%"/>
+<a href="https://simeray.com/?lang=en"><img alt="Simeray" src="assets/5025241c17eb.svg" width="100%"/></a>
 
 <p>We build web and mobile apps at Simeray. We also look after the servers they run on. We built Tugra to bring those servers into one panel.</p>
 
@@ -36,4 +36,4 @@
 
 <p><a href="https://github.com/sponsors/mrcandev">Sponsor Ömer</a> · <a href="https://github.com/sponsors/SimerayCom">Simeray on GitHub Sponsors</a></p>
 
-<p><a href="https://simeray.com/">Website</a> · <a href="https://www.linkedin.com/company/simeraycom">LinkedIn</a> · <a href="mailto:contact@simeray.com">Contact</a></p>
+<p><a href="https://simeray.com/?lang=en#projects">Projects</a> · <a href="https://simeray.com/start?lang=en">Start a project</a> · <a href="https://simeray.media/">Simeray Media</a> · <a href="https://www.linkedin.com/company/simeraycom">LinkedIn</a> · <a href="mailto:contact@simeray.com">Contact</a></p>

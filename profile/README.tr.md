@@ -1,6 +1,6 @@
 <p><a href="README.md"><img src="assets/flags/gb.svg" width="20" alt=""/> English</a> · <strong><img src="assets/flags/tr.svg" width="20" alt=""/> Türkçe</strong></p>
 
-<img alt="Simeray" src="assets/5025241c17eb.svg" width="100%"/>
+<a href="https://simeray.com/?lang=tr"><img alt="Simeray" src="assets/5025241c17eb.svg" width="100%"/></a>
 
 <p>Simeray’da web ve mobil uygulamalar geliştiriyor, bu uygulamaların çalıştığı sunucuları yönetiyoruz. Tuğra’yı bu sunucuları tek panelden yönetmek için geliştirdik.</p>
 
@@ -36,4 +36,4 @@
 
 <p><a href="https://github.com/sponsors/mrcandev">Ömer’i destekle</a> · <a href="https://github.com/sponsors/SimerayCom">Simeray’a sponsor ol</a></p>
 
-<p><a href="https://simeray.com/">Web</a> · <a href="https://www.linkedin.com/company/simeraycom">LinkedIn</a> · <a href="mailto:contact@simeray.com">E-posta</a></p>
+<p><a href="https://simeray.com/?lang=tr#projects">Projeler</a> · <a href="https://simeray.com/start?lang=tr">Proje başlat</a> · <a href="https://simeray.media/tr">Simeray Media</a> · <a href="https://www.linkedin.com/company/simeraycom">LinkedIn</a> · <a href="mailto:contact@simeray.com">E-posta</a></p>
