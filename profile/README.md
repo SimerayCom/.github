@@ -2,21 +2,21 @@
 
 <img alt="Simeray" src="assets/5025241c17eb.svg" width="100%"/>
 
-<p>We build web and mobile apps at Simeray. We also look after the servers they run on. We built Tuğra to bring those servers into one panel.</p>
+<p>We build web and mobile apps at Simeray. We also look after the servers they run on. We built Tugra to bring those servers into one panel.</p>
 
-<h2>Tuğra</h2>
+<h2>Tugra</h2>
 
-<p align="center"><a href="https://github.com/SimerayCom/tugra"><picture><source media="(prefers-color-scheme: dark)" srcset="https://widgets.mrcan.dev/v1/project.svg?user=mrcandev&amp;lang=en&amp;theme=dark&amp;palette=Tugra&amp;repo=SimerayCom/tugra"/><img alt="Tuğra · stars and forks" src="https://widgets.mrcan.dev/v1/project.svg?user=mrcandev&amp;lang=en&amp;theme=light&amp;palette=Tugra&amp;repo=SimerayCom/tugra" width="400"/></picture></a> <a href="https://github.com/SimerayCom/tugra"><picture><source media="(prefers-color-scheme: dark)" srcset="https://widgets.mrcan.dev/v1/languages.svg?user=mrcandev&amp;lang=en&amp;theme=dark&amp;palette=Tugra&amp;repo=SimerayCom/tugra"/><img alt="Tuğra · code by language" src="https://widgets.mrcan.dev/v1/languages.svg?user=mrcandev&amp;lang=en&amp;theme=light&amp;palette=Tugra&amp;repo=SimerayCom/tugra" width="400"/></picture></a></p>
+<p align="center"><a href="https://github.com/SimerayCom/tugra"><picture><source media="(prefers-color-scheme: dark)" srcset="https://widgets.mrcan.dev/v1/project.svg?user=mrcandev&amp;lang=en&amp;theme=dark&amp;palette=Tugra&amp;repo=SimerayCom/tugra"/><img alt="Tugra · stars and forks" src="https://widgets.mrcan.dev/v1/project.svg?user=mrcandev&amp;lang=en&amp;theme=light&amp;palette=Tugra&amp;repo=SimerayCom/tugra" width="400"/></picture></a> <a href="https://github.com/SimerayCom/tugra"><picture><source media="(prefers-color-scheme: dark)" srcset="https://widgets.mrcan.dev/v1/languages.svg?user=mrcandev&amp;lang=en&amp;theme=dark&amp;palette=Tugra&amp;repo=SimerayCom/tugra"/><img alt="Tugra · code by language" src="https://widgets.mrcan.dev/v1/languages.svg?user=mrcandev&amp;lang=en&amp;theme=light&amp;palette=Tugra&amp;repo=SimerayCom/tugra" width="400"/></picture></a></p>
 
-<p><a href="https://github.com/SimerayCom/tugra">Tuğra</a> lets you deploy an application, inspect its logs and manage its database on your own servers. If you already use Coolify, you can see what Tuğra would import before changing anything.</p>
+<p><a href="https://github.com/SimerayCom/tugra">Tugra</a> lets you deploy an application, inspect its logs and manage its database on your own servers. If you already use Coolify, you can see what Tugra would import before changing anything.</p>
 
-<p><a href="https://tugra.io/"><img alt="Explore Tuğra" src="assets/8eb871eb38c2.svg" width="181"/></a> <a href="https://tugra.io/docs/"><img alt="Read the docs" src="assets/0b4e4c13ec5a.svg" width="140"/></a> <a href="https://github.com/SimerayCom/tugra"><img alt="Source" src="assets/575f71e88702.svg" width="113"/></a></p>
+<p><a href="https://tugra.io/"><img alt="Explore Tugra" src="assets/8eb871eb38c2.svg" width="181"/></a> <a href="https://tugra.io/docs/"><img alt="Read the docs" src="assets/0b4e4c13ec5a.svg" width="140"/></a> <a href="https://github.com/SimerayCom/tugra"><img alt="Source" src="assets/575f71e88702.svg" width="113"/></a></p>
 
 <h3>Where to start</h3>
 
 <ul>
-<li><strong>Trying Tuğra for the first time?</strong> <a href="https://tugra.io/#install">Install it on a server you control</a>.</li>
-<li><strong>Already running Coolify?</strong> <a href="https://tugra.io/docs/move-off-coolify/">Preview what Tuğra can import</a>.</li>
+<li><strong>Trying Tugra for the first time?</strong> <a href="https://tugra.io/#install">Install it on a server you control</a>.</li>
+<li><strong>Already running Coolify?</strong> <a href="https://tugra.io/docs/move-off-coolify/">Preview what Tugra can import</a>.</li>
 <li><strong>Working with an AI agent?</strong> <a href="https://tugra.io/features/#mcp">Explore the MCP interface</a>.</li>
 </ul>
 
@@ -32,7 +32,7 @@
 
 <h2>Get involved</h2>
 
-<p><a href="https://github.com/SimerayCom/tugra/discussions">Ask about Tuğra</a> or report a bug in <a href="https://github.com/SimerayCom/tugra/issues">Tuğra</a> or <a href="https://github.com/mrcandev/github-widgets-community/issues">Widgets</a>.</p>
+<p><a href="https://github.com/SimerayCom/tugra/discussions">Ask about Tugra</a> or report a bug in <a href="https://github.com/SimerayCom/tugra/issues">Tugra</a> or <a href="https://github.com/mrcandev/github-widgets-community/issues">Widgets</a>.</p>
 
 <p><a href="https://github.com/sponsors/mrcandev">Sponsor Ömer</a> · <a href="https://github.com/sponsors/SimerayCom">Simeray on GitHub Sponsors</a></p>
 
